@@ -4,7 +4,7 @@
 
 # Papyrus 📄
 
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.15+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.116+-009688?logo=fastapi&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7+-646CFF?logo=vite&logoColor=white)
 ![React](https://img.shields.io/badge/React-19+-61DAFB?logo=react&logoColor=white)
@@ -31,7 +31,7 @@
 Ensure you have the following installed:
 
 - **Node.js**: v22 or later
-- **Python**: v3.11 or later
+- **Python**: v3.15 or later
 - **Poetry**: for managing Python dependencies
 - **Docker** (optional, for containerized setup)
 
